@@ -1,4 +1,4 @@
 module InChIGem
-  VERSION = '1.06'
-  GEMVERSION = VERSION + '.1'
+  VERSION = '1.07.5'
+  GEMVERSION = VERSION
 end
