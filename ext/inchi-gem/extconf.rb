@@ -6,7 +6,7 @@ main_dir = File.expand_path(File.join(File.dirname(__FILE__)))
 inchi_src = File.join(main_dir, "inchi_src")
 libinchi_src = File.join(inchi_src, "INCHI-1-SRC/INCHI_API/libinchi/src")
 libinchi_build = File.join(inchi_src, "build")
-inchi_version = "d124ee52b4de0ed3d608d2a3d522b939f01f2549"
+inchi_version = "11a87982bb518f57ac013f0b258c283655e1ea1d" # IUPAC-InChI v1.07.5
 
 ### Download InChI source
 FileUtils.rm_rf inchi_src
